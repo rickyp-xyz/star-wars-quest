@@ -1,70 +1,69 @@
-# Getting Started with Create React App
+# Star Wars Quest
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+**Star Wars Quest** is an interactive web application built with React, TypeScript, and Tailwind CSS. It allows Star Wars fans to select their favorite galactic heroes, rate their passion for the franchise, and test their destiny by revealing a randomized Star Wars character to see if it matches their choice.
 
-## Available Scripts
+## Key Features
 
-In the project directory, you can run:
+* **Passion Rating Slider:** A dynamic slider from 0 to 10 that grades your connection to the Force. Sliding to 0 warns of the Dark Side, while reaching 10 crowns you a Jedi Master.
+* **Character Selector:** Choose your hero by typing their name manually or using quick-select buttons for popular heroes like Luke Skywalker, Han Solo, Rey, or Din Djarin.
+* **Destiny Generator:** Press a button to randomly summon a Star Wars character, complete with their image, faction affiliation, iconic weapon, and famous quote.
+* **Choice Comparison:** Instantly compare your selected hero against the randomly generated character to see if your fates align.
 
-### `npm start`
+## Built With
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+* **React (v18+):** For building a responsive, component-driven user interface.
+* **TypeScript:** For ensuring type-safe, reliable, and predictable code logic.
+* **Tailwind CSS:** For modern, clean, and mobile-friendly styling.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Project Structure
 
-### `npm test`
+```text
+src/
+├── assets/img/                     # Character profile images
+├── components/                     # Reusable interface sections
+│   ├── footer/                     # Page footer
+│   ├── game/                       # Main application workspace
+│   │   ├── CharacterSelector.tsx   # Hero selection form
+│   │   ├── Game.tsx                # Main layout wrapper
+│   │   ├── RandomCharacter.tsx     # Character generator & comparison
+│   │   └── RatingSlider.tsx        # Interactive Force slider
+│   └── header/                     # Page navigation and title
+├── styles/
+│   └── globals.css                 # Core global styles and Tailwind layout
+├── App.tsx                         # Root component housing the core app skeleton
+└── index.tsx                       # Main application entry point
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## Installation & Setup
 
-### `npm run build`
+Follow these quick steps to run the project locally on your machine:
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### 1. Clone the repository
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+```bash
+git clone https://github.com/rickyp-xyz/star-wars-quest
+cd star-wars-quest
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### 2. Install dependencies
 
-### `npm run eject`
+Ensure you have Node.js installed, then run:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### 3. Start the development server
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+The application will open automatically in your browser at `http://localhost:3000`.
 
-## Learn More
+## How to Play
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+1. Adjust the slider at the top to display your level of Star Wars fandom.
+2. Select your hero using the custom input box or click one of the quick-select buttons.
+3. Click **"Reveal Your Character"** on the right side to randomly generate a Star Wars legend.
+4. Click **"Compare with Your Choice"** to see if your prediction matches your destiny!

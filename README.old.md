@@ -1,13 +1,12 @@
-## Disney Character Quiz
+# Disney Character Quiz
+
+[Demo](https://star-wars-quest.vercel.app)
+
+[![Demo](https://repository-images.githubusercontent.com/357985915/1f5f0d37-77af-4e78-8068-57a755a3ce9a)](https://star-wars-quest.netlify.app)
 
 An engaging web application featuring a Disney character quiz with interactive elements such as a navigation menu, character selection, and a comparison tool to determine your favourite character against a randomly generated one.
 
-[Demo](https://disney-character-quiz.vercel.app)
-
-[![Demo](
-https://repository-images.githubusercontent.com/357985915/ebc82f06-f02c-4bad-88d9-a0d326a52b5d)](https://disney-character-quiz.vercel.app)
-
-### Project Background
+## Project Background
 
 Create a dynamic web page using JavaScript which will allow the user to play a game to randomly select a Disney character, and for a short biography of that character to appear on the page.
 
@@ -18,7 +17,7 @@ Create a dynamic web page using JavaScript which will allow the user to play a g
   - You may add additional biographical information if you wish.
   - Your chosen characters can be a selection of Disney characters or they can all be from the same movie, especially if you have a favourite Disney film.
 
-### The Web Page Should Consist Of
+## The Web Page Should Consist Of
 
 - A main heading
 - A menu button to expand the menu showing two additional links
@@ -36,7 +35,7 @@ Create a dynamic web page using JavaScript which will allow the user to play a g
     button, to allow the user to Rate their love of Disney. - A function should be called when the pointer changes, and you should code in about 3 – 4 different responses for the user.
 - You have the option of adding in a comparison button to compare the character value that you entered in at the top of the page against the randomly generated character and have a win message appear on the screen if they match.
 
-### Requirements
+## Requirements
 
 - [x] It is preferred to enter the JavaScript code in an External JS file instead of embedding the code in the HTML.
 - [x] All HTML content must be marked up using HTML5.
@@ -50,4 +49,4 @@ Create a dynamic web page using JavaScript which will allow the user to play a g
 - [x] Any images used should be referenced in the comments of your code. Please ensure to use the **actual website** the image is from and not just Google Images.
 - [x] As the Disney title is licensed and copyrighted material, please include the copyright information for Disney in the footer.
 
-<sub>Patrik Richard Szilagyi, 2020</sub>
+<sub>Richard Szilagyi, 2020</sub>
